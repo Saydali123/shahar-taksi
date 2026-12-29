@@ -1,6 +1,6 @@
 // Bir marta ochilgan o‘yin keyingi safar tez va internetsiz ochiladi; sahifaning o‘zi avval tarmoqdan olinadi, shunda yangi versiya darhol chiqadi
 // Nom boshidagi «shahar-taksi-» atayin qoldi: shu manzilda turgan eski o‘yinning xotirasi ham tozalanadi
-const NAME = 'shahar-taksi-', CACHE = NAME + '26effba83d', FILES = ['./', './app.26effba83d.js', './manifest.webmanifest', './icon-192.png', './data/map/tash.json'];
+const NAME = 'shahar-taksi-', CACHE = NAME + 'ba37427ac2', FILES = ['./', './app.ba37427ac2.js', './manifest.webmanifest', './icon-192.png', './data/map/tash.json'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n.startsWith(NAME) && n !== CACHE).map(n => caches.delete(n)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
