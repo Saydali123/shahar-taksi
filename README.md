@@ -1,6 +1,6 @@
 # KATTA ŞAHAR
 
-Haqiqiy xarita asosidagi bepul 3D şahar öyini, butun Toşkent va Qarşi: https://saydali123.github.io/shahar-taksi/
+Haqiqiy xarita asosidagi bepul 3D şahar öyini, butun Toşkent va Qarşi City: https://saydali123.github.io/shahar-taksi/
 
 Telefonda ham, kompyuterda ham brauzerda oçiladi, örnatiş şart emas.
 
